@@ -1,0 +1,40 @@
+{
+  "name": "behavior-shield",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source behavioral anomaly detection library for web applications",
+  "keywords": [
+    "fraud-detection",
+    "behavior-analysis",
+    "bot-detection",
+    "security",
+    "behavioral-biometrics"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run build:libs && npm run dev --workspace=@behavior-shield/demo",
+    "build": "npm run build --workspaces",
+    "build:libs": "npm run build --workspace=@behavior-shield/core && npm run build --workspace=@behavior-shield/react",
+    "test": "npm run test --workspaces",
+    "lint": "npm run lint --workspaces",
+    "type-check": "npm run type-check --workspaces",
+    "clean": "npm run clean --workspaces && rm -rf node_modules",
+    "core:dev": "npm run dev --workspace=@behavior-shield/core",
+    "react:dev": "npm run dev --workspace=@behavior-shield/react",
+    "demo:dev": "npm run dev --workspace=@behavior-shield/demo",
+    "demo:build": "npm run build --workspace=@behavior-shield/demo",
+    "install:all": "npm install"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}

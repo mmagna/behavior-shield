@@ -1,0 +1,40 @@
+{
+  "name": "@behavior-shield/core",
+  "version": "0.1.0",
+  "description": "Core behavioral detection and analysis engine",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build",
+    "type-check": "tsc --noEmit",
+    "test": "vitest",
+    "lint": "eslint src"
+  },
+  "keywords": [
+    "behavior-detection",
+    "fraud-detection",
+    "bot-detection",
+    "behavioral-biometrics"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.11",
+    "vite-plugin-dts": "^3.7.1",
+    "vitest": "^1.2.1"
+  }
+}
